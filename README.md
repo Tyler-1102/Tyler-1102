@@ -7,36 +7,18 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=2F6F73&center=true&vCenter=true&width=720&lines=Psychology+%E2%86%92+SW%2FAI+%E2%86%92+Product;Frontend+with+data+and+LLM+thinking;Building+services+for+real+people)](https://git.io/typing-svg)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Tyler--1102-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Tyler-1102)
-[![Portfolio](https://img.shields.io/badge/Portfolio-HR%20x%20IT-2F6F73?style=flat-square&logo=notion&logoColor=white)](https://app.notion.com/p/HR-x-IT-3fc9501391e382a08e4b81aa18eed57c)
 [![Mail](https://img.shields.io/badge/Mail-7176ryu%40naver.com-F59E0B?style=flat-square&logo=naver&logoColor=white)](mailto:7176ryu@naver.com)
 
 </div>
 
 <br>
 
-<table>
-  <tr>
-    <td width="58%" valign="top">
-      <h3>About me</h3>
-      <p>
-        심리학을 전공했고 SSAFY SW·AI 과정에서 프론트엔드, 데이터, LLM 기반 서비스를 만들었습니다.
-        사람의 맥락을 먼저 읽고, 그 흐름을 화면과 API, 데이터와 AI 기능으로 연결하는 개발을 좋아합니다.
-      </p>
-      <p>
-        최근에는 HR/노무, 아동 인지 훈련, AI 기술 트렌드 분석처럼 사용자의 상황이 분명한 서비스에 관심이 많습니다.
-      </p>
-    </td>
-    <td width="42%" valign="top">
-      <h3>Profile</h3>
-      <ul>
-        <li><b>Ajou Univ.</b> Psychology</li>
-        <li><b>SSAFY</b> SW·AI Academy, Python Track</li>
-        <li><b>Focus</b> Frontend · AI/LLM · Data-driven services</li>
-        <li><b>Keyword</b> HR x IT, Product Flow, User Context</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+## 👤 Profile
+
+- **Ajou Univ.** · Psychology
+- **SSAFY** · SW·AI Academy, Python Track
+- **Focus** · Frontend, AI/LLM, Data-driven Services
+- **Keyword** · HR x IT, Product Flow, User Context
 
 ---
 

@@ -83,7 +83,7 @@ I believe technology creates its greatest value when it addresses real human pro
 
 | Project | Role | What I built |
 | --- | --- | --- |
-| **[근로로 (moonsong)](https://github.com/Hyeongnnin/moonsong)** | Full-stack | 근로자의 권리 보호를 위한 근태·급여 계산 API, Vue 대시보드 및 AI 노무 상담 서비스 |
+| **[NOTAV](https://github.com/Hyeongnnin/moonsong)** | Full-stack | 근로자의 권리 보호를 위한 근태·급여 계산 API, Vue 대시보드 및 AI 노무 상담 서비스 |
 | **[E_roun](https://github.com/Tyler-1102/E_roun)** | Frontend | 아동 인지 훈련 앱 게임 플로우, 결과 제출, 상담사 웹 대시보드 및 통계 시각화 |
 | **[AI RADAR](https://github.com/Tyler-1102/AIRadar)** | Data & AI | 뉴스·논문·GitHub 데이터 분석, Claude 기반 기술 트렌드 분석 프롬프트 설계 |
 | **[SYNAPSE](https://github.com/Tyler-1102/Synapse)** | Frontend | Electron 기반 학습 노트, 코드 실행 UI, AI 코드 리뷰 및 Yjs/WebSocket 실시간 협업 |

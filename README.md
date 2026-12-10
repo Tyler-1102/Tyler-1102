@@ -17,9 +17,6 @@
 
 - **Ajou Univ.** · Psychology
 - **SSAFY** · SW·AI Academy, Python Track
-- **Focus** · Frontend, AI/LLM, Data-driven Services
-- **Keyword** · HR x IT, Product Flow, User Context
-
 ---
 
 ## Featured Projects

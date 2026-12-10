@@ -8,7 +8,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=2F6F73&center=true&vCenter=true&width=850&lines=Bridging+People%2C+Technology%2C+and+Product;Human-Centered+Problem+Solving;Turning+User+Needs+into+Meaningful+Solutions)](https://git.io/typing-svg)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Tyler--1102-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Tyler-1102)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-2F6F73?style=flat-square&logo=vercel&logoColor=white)](https://leesanghyeop-portfolio.vercel.app)
 [![Mail](https://img.shields.io/badge/Mail-7176ryu%40naver.com-F59E0B?style=flat-square&logo=naver&logoColor=white)](mailto:7176ryu@naver.com)
 
 </div>

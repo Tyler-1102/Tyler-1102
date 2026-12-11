@@ -123,22 +123,6 @@ I believe technology creates its greatest value when it addresses real human pro
 
 ---
 
-## 🤝 Connect with Me
-
-<div align="center">
-
-I am interested in opportunities to create meaningful services
-through human-centered thinking, technology, and collaboration.
-
-<br>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-2F6F73?style=for-the-badge&logo=vercel&logoColor=white)](https://leesanghyeop-portfolio.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tyler-1102)
-[![Email](https://img.shields.io/badge/Email-F59E0B?style=for-the-badge&logo=naver&logoColor=white)](mailto:7176ryu@naver.com)
-
-</div>
-
----
 
 <div align="center">
 
